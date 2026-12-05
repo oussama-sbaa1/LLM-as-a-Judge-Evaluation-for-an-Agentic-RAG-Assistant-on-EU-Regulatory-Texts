@@ -5,7 +5,7 @@ Section 13 of the RAG notebook calls build(). It can also be run by hand:
 
 It writes Blind_labelling_core.html: a single page that works offline in any browser. Each annotator types their
 name, scores every answer with the review guide, and downloads human_labels_<name>.csv, in the format that the judge
-(O3) and jury (O4) notebooks read. The page never shows which variant wrote an answer, nor any judge score.
+notebook reads. The page never shows which variant wrote an answer, nor any judge score.
 """
 import base64
 import csv
