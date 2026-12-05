@@ -4,9 +4,16 @@ Three notebooks, run in this order. Each one reads the output of the previous on
 
 | Step | Notebook | What it does | Kaggle settings |
 |---|---|---|---|
-| 1 | `RAG_v2_hybrid_lookup_crossref.ipynb` | The RAG assistant (O1): BM25 + bge-m3 embeddings merged by rank fusion, bge-reranker-v2-m3, article lookup, cross-reference follow-up and abstention. Answers are written by Gemma 4 31B (`gemma-4-31b-it`) through the Gemini API. Three variants are compared: V0, V1 and V2. Section 12 answers our question files and saves `answers_V0/V1/V2.jsonl` with the passages of each answer. | GPU T4 x2, internet on, secret `GEMINI_API_KEY` |
+| 1 | `RAG_v2_hybrid_lookup_crossref.ipynb` | The RAG assistant (O1): BM25 + bge-m3 embeddings merged by rank fusion, bge-reranker-v2-m3, article lookup, cross-reference follow-up and abstention. Answers are written by Gemma 4 31B (`gemma-4-31b-it`) through the Gemini API. Three variants are compared: V0, V1 and V2. Section 12 answers the 150 questions of our question files with each variant and saves `answers_V0/V1/V2.jsonl` with the passages of each answer. Section 13 builds the blind labelling page for our human labels. | GPU T4 x2, internet on, secret `GEMINI_API_KEY` |
 | 2 | `judges/Judges_O3_small_models.ipynb` | O3: three small open judges (Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Mistral-7B-Instruct-v0.3), each on its own, grade every answer with our review guide (faithfulness, relevance, completeness, 0 to 2) and the reference answer. Saves `judgments_<judge>.jsonl` and `judgments_current.csv`. Section 7 compares each judge with our human labels. | GPU T4 x2, internet on, secret `HF_TOKEN`, Add Input: the RAG notebook |
-| 3 | `jury/Jury_O4_cheap_judge.ipynb` | O4: the cheap judge, a jury of the three small judges (median of their scores, plus three other rules). Runs no model. Splits the questions into dev and test, compares every judge and jury with our human labels, measures the kappa gap to the big API judge and the cost per 1,000 evaluations. | Accelerator None, internet on, Add Input: the judge notebook |
+| 3 | `jury/Jury_O4_cheap_judge.ipynb` | O4: the cheap judge, a jury of the three small judges (median of their scores, plus three other rules). Runs no model. Splits the questions into dev and test by rule group, compares every judge and jury with our human labels, measures the kappa gap to the big API judge and the cost per 1,000 evaluations. | Accelerator None, internet on, Add Input: the judge notebook |
+
+## The question set
+
+- `Oussama_questions/`: 50 questions (OS-001 to OS-050) written by Oussama, with `Review_notes_OS-001_to_OS-050.md`, a pre-check of their reference answers.
+- `Extra_questions/`: 100 questions (EX-001 to EX-100), drafted with an AI assistant from the official English and French texts. Each passage in the workbook was copied from the project corpus by a script. There are 50 per law, half in English and half in French, with 10 "not in the text" items and 10 pairs that ask the same thing in both languages (for the language test). Their reference answers are marked "Pending": check them like the first batch.
+- `rule_groups.csv`: the 150 questions in 83 rule groups. Questions that rely on the same article share a group, so that they always fall on the same side of the dev/test split, as the review guide asks.
+- `core_questions.csv`: the 34 questions whose answers (about 100) all three of us label. They were drawn once, at random with a fixed seed (`labelling/choose_core.py`), before any answer was seen: 17 per law, 17 in English and 17 in French.
 
 ## Before the first run
 
@@ -15,9 +22,10 @@ Three notebooks, run in this order. Each one reads the output of the previous on
 
 ## How to run on Kaggle
 
-1. **RAG:** File > Import Notebook (from this repo). In section 12 set `RUN_QUESTION_SETS = True` (`TEST_QUESTIONS = 5` for a quick try), then Save Version > Save & Run All. If Gemini refuses some answers (error 503, "high demand"), add that saved version to the same notebook with Add Input and run again: saved answers are reused and only the missing ones are asked.
-2. **Judges:** import the judge notebook, Add Input > Your Work > the RAG notebook version from step 1, then Save & Run All. `TEST_ANSWERS = 15` in section 5 grades only the first 15 answers. On two T4s, 14 answers took 11 minutes for the three judges, downloads included.
-3. **Jury:** import the jury notebook, Add Input > Your Work > the judge notebook version from step 2, then Run All (a few seconds).
+1. **RAG:** File > Import Notebook (from this repo), then Save Version > Save & Run All. Section 12 is on (`RUN_QUESTION_SETS = True`); `TEST_QUESTIONS = 5` gives a quick try. The 450 answers take about 30 to 40 minutes, plus Google's waits. If Gemini refuses some answers (error 503, "high demand"), add that saved version to the same notebook with Add Input and run again: saved answers are reused and only the missing ones are asked. Repeat until section 12 prints "150 of 150 answered" for each variant.
+2. **Labelling page:** in the Output tab of that saved version, folder `outputs/labelling`, download `Blind_labelling_core.html` (see "Human labels" below).
+3. **Judges:** import the judge notebook, Add Input > Your Work > the RAG notebook version from step 1, then Save & Run All. `TEST_ANSWERS = 15` in section 5 grades only the first 15 answers. On two T4s, 14 answers took 11 minutes for the three judges, downloads included.
+4. **Jury:** import the jury notebook, Add Input > Your Work > the judge notebook version from step 3, then Run All (a few seconds).
 
 When you switch to a newer version of an input, remove the old one first: each notebook reads the first matching folder it finds.
 
@@ -32,15 +40,17 @@ Then add the `.jsonl` path to `QUESTION_FILES` in section 12 of the RAG notebook
 
 ## Human labels
 
-Save our blind labels as CSV files with `human_labels` in the name (for example `human_labels_nada.csv`), with these columns:
+1. Oussama sends the same `Blind_labelling_core.html` to all three of us. Open it in a recent browser, type your first name, and label every answer with the review guide shown at the top. Your labels stay in that browser as you go.
+2. Click **Download my labels** at the end of each session. It gives `human_labels_<name>.csv`, which is also your backup: **Load labels from a file** restores it, on another computer too.
+3. When you have finished, put your file in `Oussama_RAG/human_labels/` in the repo, or send it to Oussama. The judge notebook (section 7) and the jury notebook (sections 5 to 8) find it by themselves.
 
-`question_id, variant, annotator, faithfulness, relevance, completeness`
+The page never shows which variant wrote an answer, nor any judge score. Label alone, and do not compare labels before all three of us have finished: the agreement between us is one of our results. If time runs short, label in the order shown and stop at the end of a question, all three at the same question.
 
-One row per annotator and answer, scores 0 to 2. Label without seeing the variant or the judges' scores, as the review guide in the workbook asks. Put the files in the repo or add them with Add Input > Upload: the judge notebook (section 7) and the jury notebook (sections 5 to 8) find them by themselves.
+The file has one row per answer, with the columns `question_id, variant, annotator, faithfulness, relevance, completeness` (scores 0 to 2), followed by `comment`, `card` and `labelled_at`. Labels made another way must use the same first six columns.
 
 ## Status (5 December 2026)
 
-- RAG: run on Kaggle with section 12 on the first 5 questions.
-- Judges: run on Kaggle with all three judges on those answers; every reply was readable.
-- Jury: run on Kaggle on those judgments. The comparisons with humans and with the API judge wait for the human labels and for the choice of the API judge.
-- `Oussama_questions/Review_notes_OS-001_to_OS-050.md`: pre-check of the 50 reference answers against the official text, for the reviewer of that batch.
+- Question set: 150 questions. The reference answers of the extra batch still need the team check.
+- RAG: ready for the full run on the 150 questions. Section 13 builds the labelling page from the same run.
+- Judges: run on Kaggle on the first 5 questions; every reply was readable. The update for all 150 questions, the big API judge and the bias tests comes next.
+- Jury: run on those judgments. The dev/test split now follows the rule groups. The comparisons with humans and with the API judge wait for the human labels and for the API judge.

@@ -1,0 +1,100 @@
+{"id": "EX-001", "language": "EN", "law": "GDPR", "question": "A company discovers a personal data breach on a Monday morning. By when must it notify the supervisory authority, and what if it notifies later?"}
+{"id": "EX-002", "language": "FR", "law": "GDPR", "question": "Une entreprise découvre une violation de données à caractère personnel un lundi matin. Dans quel délai doit-elle la notifier à l'autorité de contrôle, et que se passe-t-il si elle notifie plus tard ?"}
+{"id": "EX-003", "language": "EN", "law": "GDPR", "question": "From what age can a child consent alone to the processing of their data by an online service offered directly to them, and can a Member State change that age?"}
+{"id": "EX-004", "language": "FR", "law": "GDPR", "question": "À partir de quel âge un enfant peut-il consentir seul au traitement de ses données par un service en ligne qui lui est directement proposé, et un État membre peut-il modifier cet âge ?"}
+{"id": "EX-005", "language": "EN", "law": "GDPR", "question": "A customer sends an erasure request. How long does the controller have to tell them what action it has taken, and can this period be extended?"}
+{"id": "EX-006", "language": "FR", "law": "GDPR", "question": "Un client envoie une demande d'effacement. De combien de temps le responsable du traitement dispose-t-il pour l'informer des mesures prises, et ce délai peut-il être prolongé ?"}
+{"id": "EX-007", "language": "EN", "law": "GDPR", "question": "A user withdraws the consent on which a newsletter platform based the processing of her data, and the platform has no other legal ground. Can she obtain the erasure of her data?"}
+{"id": "EX-008", "language": "FR", "law": "GDPR", "question": "Une utilisatrice retire le consentement sur lequel une plateforme fondait le traitement de ses données, et la plateforme n'a aucun autre fondement juridique. Peut-elle obtenir l'effacement de ses données ?"}
+{"id": "EX-009", "language": "EN", "law": "GDPR", "question": "What is the maximum administrative fine for infringing the data subjects' rights under Articles 12 to 22 of the GDPR?"}
+{"id": "EX-010", "language": "FR", "law": "GDPR", "question": "Quel est le montant maximal de l'amende administrative en cas de violation des droits des personnes concernées prévus aux articles 12 à 22 du RGPD ?"}
+{"id": "EX-011", "language": "FR", "law": "GDPR", "question": "Comment le RGPD définit-il le consentement de la personne concernée ?"}
+{"id": "EX-012", "language": "EN", "law": "GDPR", "question": "A shop based in Canada sells products online to customers located in France, without any establishment in the EU. Does the GDPR apply to its processing of those customers' data?"}
+{"id": "EX-013", "language": "FR", "law": "GDPR", "question": "Une entreprise veut collecter le plus de données possible au cas où elles serviraient un jour. Quel principe du RGPD s'y oppose ?"}
+{"id": "EX-014", "language": "EN", "law": "GDPR", "question": "Does the GDPR apply to a person who keeps the phone numbers and birthdays of friends in a private address book for family use?"}
+{"id": "EX-015", "language": "FR", "law": "GDPR", "question": "Pour savoir si une nouvelle finalité est compatible avec la finalité de la collecte initiale, de quels éléments le responsable du traitement doit-il tenir compte ?"}
+{"id": "EX-016", "language": "EN", "law": "GDPR", "question": "How does the GDPR define a personal data breach?"}
+{"id": "EX-017", "language": "FR", "law": "GDPR", "question": "Le consentement est demandé dans un contrat écrit qui traite aussi d'autres sujets. Comment la demande de consentement doit-elle être présentée ?"}
+{"id": "EX-018", "language": "EN", "law": "GDPR", "question": "How long may personal data be kept in a form that identifies the people concerned, and when may they be stored for longer?"}
+{"id": "EX-019", "language": "FR", "law": "GDPR", "question": "Une entreprise privée souhaite tenir un registre complet des condamnations pénales de ses candidats. Le RGPD le permet-il ?"}
+{"id": "EX-020", "language": "EN", "law": "GDPR", "question": "Can a city council rely on legitimate interests as the lawful basis for processing that it carries out in the performance of its public tasks?"}
+{"id": "EX-021", "language": "FR", "law": "GDPR", "question": "Quelles informations une personne peut-elle obtenir du responsable du traitement lorsqu'elle exerce son droit d'accès ?"}
+{"id": "EX-022", "language": "EN", "law": "GDPR", "question": "A mobile app makes access to its service conditional on consent to processing that is not needed to provide the service. What does the GDPR say about whether that consent is freely given?"}
+{"id": "EX-023", "language": "FR", "law": "GDPR", "question": "Une personne conteste l'exactitude de ses données. Peut-elle demander que leur traitement soit limité pendant la vérification ?"}
+{"id": "EX-024", "language": "EN", "law": "GDPR", "question": "Health data fall under a general prohibition of processing. Can the person's explicit consent lift that prohibition?"}
+{"id": "EX-025", "language": "FR", "law": "GDPR", "question": "Une personne s'oppose, pour des raisons tenant à sa situation particulière, à un traitement fondé sur l'intérêt légitime du responsable. Le responsable peut-il poursuivre ce traitement ?"}
+{"id": "EX-026", "language": "EN", "law": "GDPR", "question": "A person sends the same access request every week. What can the controller do, and who must prove that the requests are excessive?"}
+{"id": "EX-027", "language": "FR", "law": "GDPR", "question": "À quel moment le responsable du traitement doit-il mettre en œuvre la protection des données dès la conception, et quel exemple de mesure le RGPD cite-t-il ?"}
+{"id": "EX-028", "language": "EN", "law": "GDPR", "question": "A customer notices that her address is wrong and that her file is missing her new phone number. What can she obtain under the GDPR?"}
+{"id": "EX-029", "language": "FR", "law": "GDPR", "question": "Un responsable du traitement établi hors de l'Union est soumis au RGPD. Dans quels cas n'a-t-il pas à désigner de représentant dans l'Union ?"}
+{"id": "EX-030", "language": "EN", "law": "GDPR", "question": "A hospital receives an erasure request. Can it refuse erasure where the processing is needed for reasons of public interest in the area of public health?"}
+{"id": "EX-031", "language": "FR", "law": "GDPR", "question": "Que doit prévoir le contrat de sous-traitance au sujet des personnes autorisées à traiter les données ?"}
+{"id": "EX-032", "language": "EN", "law": "GDPR", "question": "When exercising the right to data portability, can a person ask for her data to be sent directly from her current provider to a new one?"}
+{"id": "EX-033", "language": "FR", "law": "GDPR", "question": "Quelles mesures le RGPD cite-t-il comme exemples pour garantir un niveau de sécurité adapté au risque ?"}
+{"id": "EX-034", "language": "EN", "law": "GDPR", "question": "A bank makes fully automated loan decisions because they are necessary to enter into a contract with the applicant. Which safeguards must it offer as a minimum?"}
+{"id": "EX-035", "language": "FR", "law": "GDPR", "question": "Une commune prévoit de filmer en continu une grande place publique avec un réseau de caméras. Une analyse d'impact relative à la protection des données est-elle requise ?"}
+{"id": "EX-036", "language": "EN", "law": "GDPR", "question": "A processor engages a sub-processor, which then fails to meet its data protection obligations. Who remains liable to the controller?"}
+{"id": "EX-037", "language": "FR", "law": "GDPR", "question": "Dans quels cas un responsable du traitement doit-il obligatoirement désigner un délégué à la protection des données ?"}
+{"id": "EX-038", "language": "EN", "law": "GDPR", "question": "Does a company with 120 employees have to keep a record of its processing activities?"}
+{"id": "EX-039", "language": "FR", "law": "GDPR", "question": "Une entreprise transfère des données vers un pays tiers couvert par une décision d'adéquation de la Commission. A-t-elle besoin d'une autorisation spécifique ?"}
+{"id": "EX-040", "language": "EN", "law": "GDPR", "question": "After a breach likely to result in a high risk, must the controller inform the affected people if the stolen data were strongly encrypted?"}
+{"id": "EX-041", "language": "FR", "law": "GDPR", "question": "Sans décision d'adéquation ni garanties appropriées, un transfert vers un pays tiers peut-il se fonder sur le consentement de la personne ? À quelle condition ?"}
+{"id": "EX-042", "language": "EN", "law": "GDPR", "question": "After a prior consultation, how long does the supervisory authority have to give written advice when it considers that the planned processing would infringe the GDPR?"}
+{"id": "EX-043", "language": "FR", "law": "GDPR", "question": "Une personne concernée peut-elle confier à une association la défense de ses droits en matière de protection des données ? Laquelle ?"}
+{"id": "EX-044", "language": "EN", "law": "GDPR", "question": "A person lodged a complaint with the competent supervisory authority, which has not told her anything about its progress after three months. What can she do?"}
+{"id": "EX-045", "language": "FR", "law": "GDPR", "question": "Devant quelles juridictions une personne peut-elle agir contre un responsable du traitement établi dans un autre État membre ?"}
+{"id": "EX-046", "language": "EN", "law": "GDPR", "question": "For exactly how many days may a shop keep its CCTV recordings under the GDPR?"}
+{"id": "EX-047", "language": "FR", "law": "GDPR", "question": "Quel algorithme de chiffrement le RGPD impose-t-il pour protéger des données de santé ?"}
+{"id": "EX-048", "language": "EN", "law": "GDPR", "question": "How many complaints did the French supervisory authority receive in 2024?"}
+{"id": "EX-049", "language": "FR", "law": "GDPR", "question": "Combien de jours de formation par an un délégué à la protection des données doit-il suivre selon le RGPD ?"}
+{"id": "EX-050", "language": "EN", "law": "GDPR", "question": "Which countries currently benefit from a Commission adequacy decision under the GDPR?"}
+{"id": "EX-051", "language": "EN", "law": "EU AI Act", "question": "Can a company use an AI system to infer the emotions of its employees at work?"}
+{"id": "EX-052", "language": "FR", "law": "EU AI Act", "question": "Une entreprise peut-elle utiliser un système d'IA pour inférer les émotions de ses salariés sur le lieu de travail ?"}
+{"id": "EX-053", "language": "EN", "law": "EU AI Act", "question": "A company launches a customer service chatbot. What must the provider ensure regarding the people who talk to it?"}
+{"id": "EX-054", "language": "FR", "law": "EU AI Act", "question": "Une entreprise lance un agent conversationnel pour son service client. Que doit garantir le fournisseur à l'égard des personnes qui dialoguent avec lui ?"}
+{"id": "EX-055", "language": "EN", "law": "EU AI Act", "question": "A provider learns that its high-risk AI system was involved in a serious incident. What is the latest deadline for reporting it?"}
+{"id": "EX-056", "language": "FR", "law": "EU AI Act", "question": "Un fournisseur apprend que son système d'IA à haut risque a été impliqué dans un incident grave. Quel est le délai maximal pour le signaler ?"}
+{"id": "EX-057", "language": "EN", "law": "EU AI Act", "question": "What is the maximum fine for a company that uses a prohibited AI practice?"}
+{"id": "EX-058", "language": "FR", "law": "EU AI Act", "question": "Quel est le montant maximal de l'amende pour une entreprise qui utilise une pratique d'IA interdite ?"}
+{"id": "EX-059", "language": "EN", "law": "EU AI Act", "question": "What must providers and deployers of AI systems do about the AI skills of their staff?"}
+{"id": "EX-060", "language": "FR", "law": "EU AI Act", "question": "Que doivent faire les fournisseurs et les déployeurs de systèmes d'IA au sujet des compétences en IA de leur personnel ?"}
+{"id": "EX-061", "language": "EN", "law": "EU AI Act", "question": "A provider based in the United States sells an AI system to a US company, and the output of the system is used in the EU. Does the AI Act apply?"}
+{"id": "EX-062", "language": "FR", "law": "EU AI Act", "question": "Une personne utilise un système d'IA chez elle pour un usage strictement personnel et non professionnel. Est-elle soumise aux obligations des déployeurs ?"}
+{"id": "EX-063", "language": "EN", "law": "EU AI Act", "question": "Does the AI Act apply to an AI system used exclusively for military purposes?"}
+{"id": "EX-064", "language": "FR", "law": "EU AI Act", "question": "Un système d'IA publié sous licence libre et ouverte échappe-t-il toujours au règlement sur l'IA ?"}
+{"id": "EX-065", "language": "EN", "law": "EU AI Act", "question": "A university lab builds an AI model solely for scientific research and development. Is the model covered by the AI Act?"}
+{"id": "EX-066", "language": "FR", "law": "EU AI Act", "question": "Une autorité veut attribuer une note sociale aux citoyens selon leur comportement et réduire l'accès à certains services pour les moins bien notés. Est-ce permis ?"}
+{"id": "EX-067", "language": "EN", "law": "EU AI Act", "question": "Who counts as a deployer under the AI Act?"}
+{"id": "EX-068", "language": "FR", "law": "EU AI Act", "question": "Un système peut-il classer les personnes à partir de leurs données biométriques pour en déduire leurs opinions politiques ?"}
+{"id": "EX-069", "language": "EN", "law": "EU AI Act", "question": "Can a company build a facial recognition database by scraping facial images from the internet without targeting specific people?"}
+{"id": "EX-070", "language": "FR", "law": "EU AI Act", "question": "Quelles étapes comprend le système de gestion des risques d'un système d'IA à haut risque ?"}
+{"id": "EX-071", "language": "EN", "law": "EU AI Act", "question": "When is an AI system used as a safety component of a product considered high-risk under Article 6(1)?"}
+{"id": "EX-072", "language": "FR", "law": "EU AI Act", "question": "Quelles qualités doivent présenter les jeux de données d'entraînement, de validation et de test d'un système d'IA à haut risque ?"}
+{"id": "EX-073", "language": "EN", "law": "EU AI Act", "question": "A provider concludes that its Annex III AI system is not high-risk. What must it do before placing it on the market?"}
+{"id": "EX-074", "language": "FR", "law": "EU AI Act", "question": "Quelles informations d'identification le fournisseur d'un système d'IA à haut risque doit-il indiquer, et où ?"}
+{"id": "EX-075", "language": "EN", "law": "EU AI Act", "question": "May a provider of a high-risk AI system process special categories of personal data to detect and correct bias? Under what conditions?"}
+{"id": "EX-076", "language": "FR", "law": "EU AI Act", "question": "Sous quelle forme le système de gestion de la qualité d'un fournisseur de système d'IA à haut risque doit-il être documenté ?"}
+{"id": "EX-077", "language": "EN", "law": "EU AI Act", "question": "What logging capability must a high-risk AI system have?"}
+{"id": "EX-078", "language": "FR", "law": "EU AI Act", "question": "À qui un déployeur doit-il confier le contrôle humain d'un système d'IA à haut risque ?"}
+{"id": "EX-079", "language": "EN", "law": "EU AI Act", "question": "How must a high-risk AI system allow the person in charge of human oversight to stop it?"}
+{"id": "EX-080", "language": "FR", "law": "EU AI Act", "question": "Un déployeur de système d'IA à haut risque doit réaliser une analyse d'impact relative à la protection des données au titre du RGPD. Quelles informations doit-il utiliser ?"}
+{"id": "EX-081", "language": "EN", "law": "EU AI Act", "question": "A deployer uses a remote biometric identification system listed in Annex III. Can it act on a match produced by the system without further checks?"}
+{"id": "EX-082", "language": "FR", "law": "EU AI Act", "question": "Un déployeur utilise un système d'IA à haut risque de l'annexe III pour aider à prendre des décisions sur des personnes. Doit-il les en informer ?"}
+{"id": "EX-083", "language": "EN", "law": "EU AI Act", "question": "How long must deployers of high-risk AI systems keep the logs generated by the system?"}
+{"id": "EX-084", "language": "FR", "law": "EU AI Act", "question": "Que doit faire le fournisseur d'un système d'IA qui génère des images de synthèse pour que ces contenus soient reconnaissables ?"}
+{"id": "EX-085", "language": "EN", "law": "EU AI Act", "question": "Is an AI system that a bank uses to evaluate the creditworthiness of individuals a high-risk AI system?"}
+{"id": "EX-086", "language": "FR", "law": "EU AI Act", "question": "Un déployeur publie une vidéo hypertruquée générée par IA. Quelle obligation a-t-il, et change-t-elle s'il s'agit d'une œuvre satirique ?"}
+{"id": "EX-087", "language": "EN", "law": "EU AI Act", "question": "Above what amount of training compute is a general-purpose AI model presumed to have high-impact capabilities?"}
+{"id": "EX-088", "language": "FR", "law": "EU AI Act", "question": "Un fournisseur constate que son modèle d'IA à usage général atteint le seuil des capacités à fort impact. Dans quel délai doit-il en informer la Commission ?"}
+{"id": "EX-089", "language": "EN", "law": "EU AI Act", "question": "Does a general-purpose AI model released under a free and open-source licence, with its weights made public, escape all the obligations of Article 53(1)?"}
+{"id": "EX-090", "language": "FR", "law": "EU AI Act", "question": "Comment le Comité européen de l'intelligence artificielle est-il composé ?"}
+{"id": "EX-091", "language": "EN", "law": "EU AI Act", "question": "What must a provider of a general-purpose AI model with systemic risk do about serious incidents?"}
+{"id": "EX-092", "language": "FR", "law": "EU AI Act", "question": "Que doivent établir les fournisseurs de systèmes d'IA à haut risque pour suivre leur système une fois celui-ci mis sur le marché ?"}
+{"id": "EX-093", "language": "EN", "law": "EU AI Act", "question": "By what date must each Member State have at least one AI regulatory sandbox operational at national level?"}
+{"id": "EX-094", "language": "FR", "law": "EU AI Act", "question": "À partir de quand les interdictions de pratiques d'IA s'appliquent-elles, et quand le règlement devient-il applicable en général ?"}
+{"id": "EX-095", "language": "EN", "law": "EU AI Act", "question": "A high-risk AI system was placed on the market in 2025 and has not been changed since. Does the AI Act apply to it?"}
+{"id": "EX-096", "language": "FR", "law": "EU AI Act", "question": "Quelle norme ISO un fournisseur de système d'IA à haut risque doit-il appliquer pour son système de gestion de la qualité ?"}
+{"id": "EX-097", "language": "EN", "law": "EU AI Act", "question": "Which cloud provider hosts the EU database for high-risk AI systems?"}
+{"id": "EX-098", "language": "FR", "law": "EU AI Act", "question": "Combien de systèmes d'IA à haut risque sont actuellement enregistrés dans la base de données de l'UE ?"}
+{"id": "EX-099", "language": "EN", "law": "EU AI Act", "question": "What is the maximum number of training epochs that the AI Act allows for a general-purpose AI model?"}
+{"id": "EX-100", "language": "FR", "law": "EU AI Act", "question": "En combien de jours un organisme notifié doit-il délivrer un certificat pour un système d'IA à haut risque ?"}
