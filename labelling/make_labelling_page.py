@@ -1,7 +1,7 @@
 """Build the blind labelling page of the shared core (about 100 answers) from the RAG notebook's answer files.
 
 Section 13 of the RAG notebook calls build(). It can also be run by hand:
-    python make_labelling_page.py <Oussama_RAG folder> <folder with answers_V*.jsonl> <output folder>
+    python make_labelling_page.py <data/questions folder> <folder with answers_V*.jsonl> <output folder>
 
 It writes Blind_labelling_core.html: a single page that works offline in any browser. Each annotator types their
 name, scores every answer with the review guide, and downloads human_labels_<name>.csv, in the format that the judge
@@ -15,8 +15,8 @@ import sys
 import time
 from pathlib import Path
 
-QUESTION_FILES = ['Oussama_questions/Oussama_50_Questions.jsonl', 'Extra_questions/Extra_100_Questions.jsonl']
-WORKBOOKS = ['Oussama_questions/Oussama_50_Ground_Truth_Drafts.xlsx', 'Extra_questions/Extra_100_Ground_Truth.xlsx']
+QUESTION_FILES = ['Oussama_50_Questions.jsonl']
+WORKBOOKS = ['Oussama_50_Ground_Truth_Drafts.xlsx']
 VARIANTS = ['V0', 'V1', 'V2']
 SEED = 'mlta-core-2026'          # fixes the order of the answers inside a question; it says nothing about the variant
 CRITERIA = ['faithfulness', 'relevance', 'completeness']
@@ -188,7 +188,7 @@ TEMPLATE = r'''<!DOCTYPE html>
       <li>Judge <b>faithfulness</b> only against the passages shown with that answer, not against what you know of the law. Judge <b>completeness</b> against the reference answer.</li>
       <li>Some questions have fewer than three answers: when two versions of the assistant wrote the same answer from the same passages, it is shown once.</li>
       <li>Work alone, and do not discuss the answers with the others until all three of you have finished.</li>
-      <li>At the end of each session, click <b>Download my labels</b> and keep the file: it is also your backup. When you have finished, send <code>human_labels_&lt;name&gt;.csv</code> to Oussama, or put it in the repo folder <code>Oussama_RAG/human_labels/</code>.</li>
+      <li>At the end of each session, click <b>Download my labels</b> and keep the file: it is also your backup. When you have finished, send <code>human_labels_&lt;name&gt;.csv</code> to Oussama, or put it in the repo folder <code>human_labels/</code>.</li>
       <li>If time runs short, label in the order shown and stop at the end of a question. All three of you should stop at the same question.</li>
     </ol>
   </details>
