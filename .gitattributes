@@ -1,0 +1,2 @@
+# Law texts and question files are data, not code: keep them out of GitHub's language statistics
+data/** linguist-vendored
